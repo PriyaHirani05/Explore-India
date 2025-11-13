@@ -1,0 +1,693 @@
+<!-- FSD-1 -->
+<!--TITLE : EXPLORE INDIA  -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" 
+    rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Explore India</title>
+    <!-- js for slick -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="javascript.js"></script>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Slick Carousel CSS -->
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.css"/>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick-theme.min.css"/>
+    <script>
+      $(document).ready(function(){
+          $('.slick-carousel-3').slick({
+              slidesToShow: 3,     
+              slidesToScroll: 1,   
+              autoplay: true,      
+              autoplaySpeed: 3000, 
+              dots: true,          
+              arrows: true,        
+              infinite: true,      
+              responsive: [
+                  {
+                      breakpoint: 768,
+                      settings: {
+                          slidesToShow: 2, 
+                          slidesToScroll: 1
+                      }
+                  },
+                  {
+                      breakpoint: 480,
+                      settings: {
+                          slidesToShow: 1, 
+                          slidesToScroll: 1
+                      }
+                  }
+              ]
+          });
+      });
+
+      $(document).ready(function(){
+    $('.slick-carousel-4').slick({
+        slidesToShow: 4,  // Show 4 at a time
+        slidesToScroll: 1, // Move 1 slide at a time
+        autoplay: true,    // Auto-scroll enabled
+        autoplaySpeed: 2000, // 2 seconds per slide
+        dots: false,       // Hide navigation dots
+        arrows: true,      // Show prev/next arrows
+        infinite: true,    // Keeps looping infinitely
+        speed: 800,        // Smooth transition speed
+        infinite: true, // Optional: Disable infinite loop if needed
+        centerMode: false, // Disable centering (prevents cut-off edges)
+        variableWidth: false, // Ensure slides have a fixed width
+        responsive: [
+            {
+                breakpoint: 1024,
+                settings: {
+                    slidesToShow: 3
+                }
+            },
+            {
+                breakpoint: 768,
+                settings: {
+                    slidesToShow: 2 
+                }
+            },
+            {
+                breakpoint: 480,
+                settings: {
+                    slidesToShow: 1
+                }
+            }
+        ]
+    });
+});
+
+function showSlide(index) {
+            let items = document.querySelectorAll('.carousel-item');
+            items.forEach(item => item.classList.remove('active'));
+            items[index].classList.add('active');
+        }
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- navbar -->
+    <header>
+    <nav class="navbar navbar-expand-lg navbar-dark fs_20 bold_500 fixed-top">
+        <div class="container-fluid">
+          <div class=" d-flex justify-content-between "></div>
+          <div class="d-flex">
+          <a class="navbar-brand fw-bold" href="#"><img src="logo3.jpeg" style="margin-top: -10px;"></a>
+        </div>
+          <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="d-flex"></div>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="dropdown nav-item">
+                  <a href="#" id="destinationsBtn" class="nav-link" data-bs-target="#destinationsModal" data-bs-toggle="modal">Destinations ▼</a>
+              </li>
+              <li class="nav-item"><a href="#" class="nav-link">Experiences</a></li>
+              </ul>
+            </div>
+              <div class="d-flex">
+                    <button class="btn" data-bs-toggle="modal" data-bs-target="#modal"><img src="search-1.jpg"  style="height: 40px; width: 40px;"></button>
+                    <button class="btn border border-right-0 border-top-0 border-bottom-0" data-bs-toggle="modal" data-bs-target="#modal2"><img src="profile-2.jpeg" style="height: 40px; width: 40px;"></button>
+                    <button class="btn" data-bs-toggle="modal" data-bs-target="#model1"><span class="navbar-toggler-icon" id="toggler-icon"></span></button>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<div>
+<!--section-1 start-->
+  <section id="section-1">
+    <div id="carousel1" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <video autoplay muted loop id="video-bg">
+                <source src="compress1.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="carousel-item">
+            <video autoplay muted loop id="video-bg">
+                <source src="compress4.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="carousel-item">
+            <video autoplay muted loop id="video-bg">
+                <source src="compress3.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="carousel-item">
+            <video autoplay muted loop id="video-bg">
+                <source src="compress4.mp4" type="video/mp4">
+            </video>
+          </div>
+          <!-- <div class="carousel-item">
+            <video autoplay muted loop id="video-bg">
+                <source src="compress5.mp4" type="video/mp4">
+            </video>
+          </div> -->
+          <!-- <div class="carousel-item">
+            <video autoplay muted loop id="video-bg">
+                <source src="compress6.mp4" type="video/mp4">
+            </video>
+          </div> -->
+        </div>
+        <div class="carousel-links">
+          <a href="#slide1" onclick="showSlide(0)">India 360</a>
+          <a href="#slide2" onclick="showSlide(1)">Adventure</a>
+          <a href="#slide3" onclick="showSlide(2)">Nature</a>
+        </div>
+        <!-- <div class="inline-block">
+          <div><a href="#" data-bs-target="#carousel1" data-bs-slide-to="0">Wild Life</a></div>
+          <div><a href="#" data-bs-target="#carousel1" data-bs-slide-to="1">Culture</a></div>
+          <div><a href="#" data-bs-target="#carousel1" data-bs-slide-to="2">Food</a></div>
+        </div> -->
+        <button class="carousel1-control-prev " type="button" data-bs-target="#carousel1" data-bs-slide="prev">
+          <span class="carousel1-control-prev-icon"></span>
+        </button>
+        <button class="carousel1-control-next " type="button" data-bs-target="#carousel1" data-bs-slide="next">
+          <span class="carousel1-control-next-icon"></span>
+        </button>
+    </div>
+  </section>
+<!--section-1 end-->
+
+<!--section-2 start-->
+  <section id="section-2">
+    <div class="container-fluid img-2 p-0">
+      <div class="container-fluid fixed-title-2">
+        <div class="d-flex justify-content-center">
+          <h1 id="DESTINATIONS">DESTINATIONS</h1>
+        </div>
+        <div class="d-flex justify-content-center">
+          <h3 id="bucket-list">for every bucket list</h3>
+        </div>
+      </div>
+      <div id="backgroundCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+              <div class="carousel-item active" style="background-image: url('delhi-1.jpg');">
+                  <div class="destination-box">
+                      <h2>Dehli</h2>
+                  </div>
+              </div>
+              <div class="carousel-item" style="background-image: url('gurugram.jpg');">
+                  <div class="destination-box">
+                      <h2>gurugram</h2>
+                  </div>
+              </div>
+              <div class="carousel-item" style="background-image: url('chandigrah.jpg');">
+                  <div class="destination-box">
+                      <h2>Chandighadh</h2>
+                  </div>
+              </div>
+              <div class="carousel-item" style="background-image: url('udipur.jpg');">
+                <div class="destination-box">
+                    <h2>Udaipur</h2>
+                </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('haridwar.jpg');">
+                  <div class="destination-box">
+                      <h2>Haridwar</h2>
+                  </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('darjeeling.jpg');">
+              <div class="destination-box">
+                  <h2>darjeeling</h2>
+              </div>
+            </div>
+            <div class="carousel-item" style="background-image: url('bhubaneswar.jpg');">
+              <div class="destination-box">
+                  <h2>Bhubaneswar</h2>
+              </div>
+            </div>
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#backgroundCarousel" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#backgroundCarousel" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Next</span>
+          </button>
+      </div>
+    </div>
+  </section>
+<!--section-2 end-->
+
+<!--section-3 start-->
+  <section id="section-3">
+    <div class="container-fluid carousel-container">
+        <div class="img-3">
+            <div class="fixed-title-3">
+              <div class="d-flex justify-content-center">
+                <h1 id="attractions">ATTRACTIONS</h1>
+              </div>
+              <div class="d-flex justify-content-center">
+                <p id="stories">worth a thousand stories</p>
+              </div>
+            </div>
+            <!-- carousel start -->
+              <div class="carousel-wrapper">
+                  <div class="slick-carousel-3">
+                      <div><img src="chandigrah.jpg" class="carousel-img" alt="Slide 1"></div>
+                      <div><img src="amritasar.jpg" alt="Slide 2"></div>
+                      <div><img src="bhubaneswar.jpg" alt="Slide 3"></div>
+                      <div><img src="darjeeling.jpg" alt="Slide 4"></div>
+                      <div><img src="gurugram.jpg" alt="Slide 5"></div>
+                      <div><img src="haridwar.jpg" alt="Slide 6"></div>
+                  </div>
+              </div>
+          <!-- carousel end -->
+        </div>
+    </div>
+</section>
+<!--section-3 end-->
+</div>
+
+<!--section-4 start-->
+<section id="section-4">
+  <div class="container-fluid">
+    <div class="fixed-title-4">
+      <div class="d-flex justify-content-center">
+        <h6 id="crafts">EXQUISITE CRAFTS</h6>
+      </div>
+      <div class="d-flex justify-content-center">
+        <h6 id="traditions">of timeless tadition</h6>
+      </div>
+    </div>
+    <div class="slick-carousel-4">
+      <div class="craft-card">
+          <img src="aipan uttrakhand.jpg" alt="Silver Filigree">
+          <div class="craft-info">
+              <p class="craft-location d-flex">Uttrakhand</p>
+              <h3 class="craft-title d-flex">aipan</h3>
+          </div>
+      </div>
+      <div class="craft-card">
+          <img src="bagh prints madhya pradesh.jpg" alt="Zardozi Embroidery">
+          <div class="craft-info">
+              <p class="craft-location d-flex">madhya Pradesh</p>
+              <h3 class="craft-title d-flex">Bagh prints</h3>
+          </div>
+      </div>
+      <div class="craft-card">
+          <img src="muga silk asam.jpg" alt="Aipan">
+          <div class="craft-info">
+              <p class="craft-location d-flex">Asam</p>
+              <h3 class="craft-title d-flex">Muga silk</h3>
+          </div>
+      </div>
+      <div class="craft-card">
+          <img src="santi pore saree west bengal.jpg" alt="Santipore Saree">
+          <div class="craft-info">
+              <p class="craft-location d-flex">West Bengal</p>
+              <h3 class="craft-title d-flex">Santipore Saree</h3>
+          </div>
+      </div>
+      <div class="craft-card">
+          <img src="paunchei mizoram.jpg" alt="Pattachitra">
+          <div class="craft-info">
+              <p class="craft-location d-flex">Mizoram</p>
+              <h3 class="craft-title d-flex">Paunchei</h3>
+          </div>
+      </div>
+      <div class="craft-card">
+          <img src="patola gujrat.jpg" alt="Bandhani">
+          <div class="craft-info">
+              <p class="craft-location d-flex">Gujarat</p>
+              <h3 class="craft-title d-flex">Patola Saree</h3>
+          </div>
+      </div>
+      <div class="craft-card">
+          <img src="zardari amboidary uttarpradesh.jpg" alt="Madhubani">
+          <div class="craft-info">
+              <p class="craft-location d-flex">uttarpradesh</p>
+              <h3 class="craft-title d-flex"> zardari amboidary</h3>
+          </div>
+      </div>
+      <div class="craft-card">
+          <img src="walnut wood carving kashmir.jpg" alt="Kantha Embroidery">
+          <div class="craft-info">
+              <p class="craft-location d-flex">jammu and kashmir</p>
+              <h3 class="craft-title d-flex"> walnut wood carving</h3>
+          </div>
+      </div>
+  </div>
+  <div class="container d-flex justify-content-center" id="events-festivals">
+    <button class="btn" type="button" id="discover-more">discover more</button>
+  </div>
+  <div class="fixed-title-5">
+    <div class="d-flex justify-content-center">
+      <h6 id="everyday">Every day a</h6>
+    </div>
+    <div class="d-flex justify-content-center">
+      <h6 id="celebration">CELEBRATION</h6>
+    </div>
+  </div>
+  <div class="container d-flex justify-content-center fillters">
+    <div class=""></div>
+    <div>
+      <button type="button" id="fillter1">By Month</button>
+    </div>
+    <div>
+        <button type="button" id="fillter2">By State</button>
+    </div>
+    <div>
+        <button type="button" id="fillter3">By Interest</button>
+    </div>
+  </div>
+  </div>
+</section>
+<!--section-4 end-->
+
+<!--section-5 start-->
+<section id="section-5">
+  <div class="container-fluid">
+    <div class="fixed-title-6">
+      <div class="d-flex justify-content-center">
+        <h6 id="crafts">TRAVEL DIARIES</h6>
+      </div>
+      <div class="d-flex justify-content-center">
+        <h6 id="traditions">for every passion</h6>
+      </div>
+    </div>
+    <div class="container d-flex justify-content-center fillters-diaries">
+      <div>
+          <button type="button" id="fillter4">Interest</button>
+      </div>
+      <div>
+          <button type="button" id="fillter5">regions</button>
+      </div>
+    </div>
+  </div>
+</section>
+<!--section-5 end-->
+
+<!--section-6 start-->
+<section id="section-6">
+  <div class="container-fluid">
+    <div id="why-us">Why Choose Us ?</div>
+    <div class="features-container">
+      <div class="feature-box light-green">
+          <div class="icon">👍</div>
+          <h2>20+ Year Experience</h2>
+          <p>Boasting over two decades in the tourism and hospitality industry, Tour My India has amassed invaluable experience that sets us apart.</p>
+      </div>
+
+      <div class="feature-box light-blue">
+          <div class="icon">👍</div>
+          <h2>A Team of Experts</h2>
+          <p>Our experienced team at Tour My India is more than just proficient; they are destination experts for every location within the mesmerizing landscape of India.</p>
+      </div>
+
+      <div class="feature-box light-red">
+          <div class="icon">👍</div>
+          <h2>Verified Hotels</h2>
+          <p>We offer a meticulously selected and verified list of high-grade hotels. Our partners consistently deliver top-notch service, ensuring an exceptional experience for our guests.</p>
+      </div>
+
+      <div class="feature-box light-yellow">
+          <div class="icon">👍</div>
+          <h2>Value for Money Tours</h2>
+          <p>With Tour My India, your vacation is not just about sightseeing; it's about creating memories that last a lifetime. Our holiday packages are hassle-free and designed with a focus on value for money.</p>
+      </div>
+  </div>
+
+  </div>
+</section>
+<!--section-6 end-->
+
+<!--section-7 start-->
+  <section id="section-7">
+    <div class="container-fluid back-2 d-flex justify-content-center">
+      <div class="row">
+        <div class="col-4">
+          <div>
+            <h1 class="title">Explore India</h1>
+            <h1><a id="follow-us" href="#modal2">FOLLOW US</a></h1>
+            <div id="social-media">
+              <div class="social-icons d-flex gap-3 mt-3">
+                <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f fa-lg"></i></a>
+                <a href="https://www.twitter.com" target="_blank"><i class="fab fa-twitter fa-lg"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram fa-lg"></i></a>
+                <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube fa-lg"></i></a>
+                <a href="https://www.linkedin.com" target="_blank"><i class="fab fa-linkedin fa-lg"></i></a>
+              </div>  
+            </div>          
+          </div>
+        </div>
+      </div>
+      <div class="col-3">
+        <div>
+          <h1 class="title">Quick links</h1>
+          <ul>
+            <li><a class="items-7" href="#section-1">Incredible India</a></li>
+            <li><a class="items-7" href="#section-3">Attractions</a></li>
+            <li><a class="items-7" href="#section-5">Experiences</a></li>
+            <li><a class="items-7" href="#events-festivals">Festivals and Events</a></li>
+            <li><a class="items-7" href="#">FAQs</a></li>
+            <li><a class="items-7" href="#">Content Hub</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-3">
+        <div>
+          <h1 class="title">Newsletter</h1>
+          <h1 class="items-7">Sign up for exciting news, learn more about our events and get great travel ideas.</h1>
+        </div>
+      </div>
+      <div class="col-2">
+        <div>
+          <h1 class="title">Scan to chat</h1>
+          <img class="img-7" src="qr.png">
+        </div>
+      </div>
+    </div>
+  </section>
+<!--section-7 end-->
+
+
+
+    <!-- modal-1 -->
+    <div class="modal" id="model1">
+        <div class="modal-dialog modal-xxl">
+          <div class="modal-content">
+            <div class="modal-header">
+              <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+              
+            </div>
+            <div class="modal-body fs_20 bold_500">
+                <a href="#">Incredible India content Hub</a><br>
+                <a href="#">Travel For LiFE</a><br>
+                <a href="#">Coloyes of India</a><br>
+                <a href="#">FAQs</a><br>
+                <a href="#">Contact Us</a><br>
+                <a href="#">Privacy Policy</a><br>
+                <a href="#">Terms of Use</a><br>
+                <div class="social-icons">
+                  <a href="#"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#"><i class="fab fa-twitter"></i></a>
+                  <a href="#"><i class="fab fa-instagram"></i></a>
+                  <a href="#"><i class="fab fa-youtube"></i></a>
+                  <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        </div>
+    </div>
+    <!-- modal-2 -->
+    <div class="modal" id="modal2">
+      <div class="modal-dialog modal-xxl">
+        <div class="modal-content">
+          
+            <div class="modal-header">
+              <button type="button" class="btn-close" id="close" data-bs-dismiss="modal" aria-label="close"></button>
+            </div>
+            <div class="modal-body">
+              <div class="row">
+                <div class="col">
+                  <img src="form-image.jpg" style="height: 100%; width: 100%;">
+                </div>
+                <div class="col" id="form">
+                <form  method="post" action="#login.php" name="signupform" onsubmit="validateform();">
+                  <div class="row">
+                    <div class="col"><h1 id="create-account">Create an account</h1></div>
+                  </div>
+                  <div class="row">
+                    <div class="col"><h2 id="signup">Signup</h2></div>
+                    <div class="col"><h2 id="or">|</h2></div>
+                    <div class="col"><h2 id="login">Login</h2></div>
+                  </div>
+                  <form>
+                    <div class="row">
+                      <div class="col">
+                          <input class="form-control inputs" type="text" placeholder="First Name* " name="firstname">
+                        </div>
+                        <div class="col">
+                          <input class="form-control inputs align-start" type="text" placeholder="Last Name* " name="lastname">
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="col">
+                          <input class="form-control inputs" type="password" placeholder="Password* " name="password">
+                        </div>
+                        <div class="col">
+                          <input class="form-control inputs align-start" type="password" placeholder="Confirm Password* " name="confirmpass">
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="col">
+                          <input class="form-control inputs" type="email" placeholder="Email* " name="email">
+                        </div>
+                        <div class="col">
+                          <input class="form-control inputs align-start" type="text" placeholder="Country* " name="country">
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="col">
+                          <label class="form-check-label d-flex" id="checkbox">
+                            <input type="checkbox" class="form-check-input">
+                            <div>   I accept turms and conditions</div>
+                          </label>
+                        </div>
+                      </div>
+                      <div class="row">
+                        <div class="col">
+                          <button type="submit" class="btn btn-pill btn-signup" id="signup-btn">Signup</button>
+                        </div>
+                      </div>
+                    </form>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+      </div>
+    <!--modal-3-->
+    <div id="destinationsModal" class="modal" tabindex="-1" aria-labelledby="destinationsModalLabel" aria-hidden="true">
+      <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+          <div class="modal-header">
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+              <div class="modal-dropdown">
+                  <a class="dropdown-item" onclick="showContent('states')">States & UTs</a>
+                  <a class="dropdown-item" onclick="showContent('destinations')">Destinations</a>
+                  <a class="dropdown-item" onclick="showContent('parks')">National Parks</a>
+              <!-- Content Section to Display Selected Dropdown Item -->
+              <div id="modal-content-section">
+                  <div id="states" class="content-section">
+                      <ul class="regions">
+                          <li class="region">
+                              <img src="North.jpeg">
+                              <h3>North</h3>
+                              <ul>
+                                  <li>Chandigarh</li>
+                                  <li>Delhi</li>
+                                  <li>Haryana</li>
+                                  <li>Himachal Pradesh</li>
+                                  <li>Jammu and Kashmir</li>
+                                  <li>Ladakh</li>
+                                  <li>Punjab</li>
+                              </ul>
+                            </li>
+                      
+                          <li class="region">
+                              <img src="North-East.jpeg">
+                              <h3>North East</h3>
+                              <ul>
+                                  <li>Arunachal Pradesh</li>
+                                  <li>Assam</li>
+                                  <li>Manipur</li>
+                                  <li>Meghalaya</li>
+                                  <li>Mizoram</li>
+                                  <li>Nagaland</li>
+                                  <li>Sikkim</li>
+                              </ul>
+                            </li>
+                      
+                          <li class="region">
+                              <img src="East.jpeg">
+                              <h3>East</h3>
+                              <ul>
+                                  <li>Bihar</li>
+                                  <li>Jharkhand</li>
+                                  <li>Odisha</li>
+                                  <li>West Bengal</li>
+                                  <li>Andaman and Nicobar Islands</li>
+                              </ul>
+                          </li>
+                      
+                          <li class="region">
+                              <img src="Central.jpeg">
+                              <h3>Central</h3>
+                              <ul>
+                                  <li>Madhya Pradesh</li>
+                                  <li>Chhattisgarh</li>
+                              </ul>
+                          </li>
+                      
+                          <li class="region">
+                              <img src="West.jpeg">
+                              <h3>West</h3>
+                              <ul>
+                                  <li>Goa</li>
+                                  <li>Gujarat</li>
+                                  <li>Maharashtra</li>
+                                  <li>Dadra and Nagar Haveli and Daman and Diu</li>
+                              </ul>
+                          </li>
+                      
+                          <li class="region">
+                              <img src="South.jpeg">
+                              <h3>South</h3>
+                              <ul>
+                                  <li>Andhra Pradesh</li>
+                                  <li>Karnataka</li>
+                                  <li>Kerala</li>
+                                  <li>Tamil Nadu</li>
+                                  <li>Telangana</li>
+                                  <li>Puducherry</li>
+                                  <li>Lakshadweep</li>
+                              </ul>
+                          </li>
+                        </ul>
+                  </div>
+                  <!-- <div id="destinations" class="content-section" style="display: none;">
+                      <p>List of Destinations</p>
+                  </div>
+                  <div id="parks" class="content-section" style="display: none;">
+                      <p>List of National Parks</p>
+                  </div> -->
+              </div>
+          </div>
+          </div>
+      </div>
+      
+
+    
+    </div>
+  
+  
+
+
+  <script>
+    let currentIndex = 0;
+    const slides = document.querySelectorAll('.carousel-item');
+
+    function showSlide(index) {
+        slides.forEach((slide, i) => {
+            slide.classList.toggle('active', i === index);
+        });
+    }
+</script>
+</body>
+</html>

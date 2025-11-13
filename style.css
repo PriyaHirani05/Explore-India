@@ -1,0 +1,897 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+html{
+  font-size: 60%;
+  overflow-x: hidden;
+  scroll-padding-top: 7rem;
+  scroll-behavior: smooth;
+
+}
+.fs_20{
+  font-size: 20px;
+}
+
+.bold_500{
+  font-weight: 500;
+}
+.navbar{
+  background-color: black;
+  width: 100%;
+  z-index: 80;
+  height: 80px;
+  position: fw-bold;
+  opacity: 1;
+
+}
+.container-fluid, .row, .col {
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-brand img{
+  margin-left: 30px;
+  height: 90px;
+  width: 90px;
+  margin-top:0px;
+}
+
+.nav-item{
+  padding: 10px;
+}
+
+.navbar-collapse{
+justify-content: center;
+}
+
+.nav-link{
+  font-weight: bold;
+  color: white;
+}
+.nav-link:hover{
+  font-weight: bold;
+  color:rgb(246, 210, 144);
+  /* border-bottom: 2px solid rgb(246, 210, 144); */
+}
+
+.navbar-toggler{
+  right: 0;
+  font-size: 2.25rem;
+}
+@media screen and (max-width:992px) {
+  .navbar-brand img{
+    margin-left: 30px;
+  }
+  .navbar-collapse{
+    margin-left: 0px;
+      background-color:rgba(249, 244, 244,0.7);
+      margin-top: 10px;
+      width:1000px;
+      font-size: medium;
+  }
+.navbar .navbar-nav .nav-link {
+      color: black;
+      text-align: center;
+      font-size: large;
+      font-weight: bold;
+  }
+  .navbar .navbar-nav .nav-link:hover {
+    color:rgb(245, 176, 50);
+    text-align: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+}
+
+#video-bg {
+  width: 100%;
+  height: 100vh;
+  object-fit: cover; /* Ensures the video fills the entire section */
+}
+
+#model1 .modal-dialog{
+  max-width: 100%;
+  max-height: 100%;
+  position: relative;
+  top: 60px;
+  
+}
+#model1 .modal-header{
+  border-bottom: none;
+}
+#model1 a{
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+}
+#model1 a:hover{
+  color:red;
+}
+#model1 .modal-body{
+  padding: 0;
+  text-align: center;
+}
+
+#modal2 .modal-dialog{
+  max-width: 100%;
+  max-height: 100%;
+  position: relative;
+  top: 60px;
+  
+}
+#modal2 .modal-header{
+  border-bottom: none;
+}
+#modal2 a{
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-weight: bold;
+}
+#modal2 a:hover{
+  color:red;
+}
+#modal2 .modal-body{
+  padding: 0;
+  text-align: center;
+}
+
+/* div#socialmedia {
+  font-size: 5rem;
+} 
+div#socialmedia a{
+  text-decoration: none;
+} */
+.social-icons {
+  font-size: 20px; /* Adjust icon size as needed */
+}
+
+.social-icons a {
+  color: red; /* Red color for the icons */
+  margin: 0 10px; /* Space between icons */
+  text-decoration: none;
+}
+
+#States .modal-header{
+  border-bottom: none;
+}
+#toggler-icon{
+  color: white;
+  height: 40px;
+  width: 40px;
+}
+
+#create-account{
+  color: black;
+  text-align: center;
+  font-size: 65px;
+  font-weight: 900;
+  padding-bottom: 30px;
+}
+
+#signup{
+  color: red;
+  font-size: 40px;
+  text-align: end;
+  font-weight: 700;
+  padding-bottom: 30px;
+}
+
+#or{
+  color: black;
+  font-size: 40px;
+  font-weight: 200;
+  padding: 0px 0px 0px 0px;
+}
+
+#login{
+  color: black;
+  font-size: 35px;
+  text-align: start;
+  font-weight: 700;
+  padding-bottom: 30px;
+  border-right-width: 2px;
+  border-color: black;
+}
+
+#checkbox{
+  padding: 30px 0px 30px 0px;
+  font-size: 15px;
+  color: gray;
+  font-weight: 200;
+}
+
+#form{
+  padding: 20px 70px 40px 70px;
+
+}
+
+.dropdownmenu{
+  background-color: white;
+  color: black;
+  font-size: 20px;
+  max-width: 100%;
+}
+
+#close{
+  color: black;
+  height: 50px;
+  width: 50px;
+  align-content: end;
+}
+
+#signup-btn{
+  height: 50px;
+  width: 130px;
+  color: white;
+  background-color: red;
+  font-size: 15px;
+  border:none;
+  border-radius: 25px;
+
+}
+#signup-btn:hover{
+  background-color: rgb(50, 60, 245);
+}
+
+
+.inputs{
+  border-width: 0px 0px 2px 0px;
+  border-bottom-style: solid;
+  border-color: black;
+  font-size: 20px;
+  padding: 15px 30px 20px 10px;
+  color: black;
+  margin-bottom: 5px;
+  height: 50px;
+}
+
+.inputs::placeholder{
+  font-size: 20px;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.regions {
+  display: flex;
+  flex-wrap: nowrap; /* Ensures they stay in one line */
+  justify-content: space-around;
+  align-items: flex-start;
+  overflow-x: auto; /* Allows scrolling if content overflows */
+  padding: 20px;
+}
+
+.region {
+  text-align: center;
+  width: 15%; /* Adjust width based on number of items */
+  min-width: 180px;
+}
+
+.region img {
+  width: 100px; /* Adjust image size */
+  height: auto;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  width: 100%;
+  max-width: auto;
+  text-align: center;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.regions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.region {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+.region h3 {
+  color: rgb(58, 191, 243);
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  font-weight: 800;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.video{
+  height: 100%;
+  max-width: auto;
+}
+
+#backgroundCarousel {
+    width: 100vw;
+    height: 100%; /* Ensure the second carousel takes full screen height */
+}
+
+.carousel-inner {
+    width: 100%;
+    height: 100%;
+}
+
+.carousel-item {
+    width: 100vw;
+    height: 100%; /* Ensures images fit exactly like the video */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+#carousel1 {
+  width: 100vw; /* Full viewport width */
+  height: 100vh; /* Full viewport height */
+  overflow: hidden; /* Prevents any extra scrolling */
+}
+/* section-1 end */
+
+/* section-2 start */
+#section-2 {
+  height: 725 px;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.img-2 {
+  position: relative; /* Makes it the reference point */
+  width: 100%;
+  height: 900px;
+}
+
+.img-2 {
+  width: 100vw;
+  height: 100vh; /* Match the height of the first section */
+  position: relative;
+  overflow: hidden;
+}
+
+.fixed-title-2 {
+  position: absolute; /* Now scoped to .img-2 */
+  top: 50px; /* Adjust as needed */
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 3rem;
+  font-weight: bold;
+  z-index: 3;
+}
+
+.carousel-item::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0));
+}
+
+.destination-box {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding-top: 500px;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+}
+
+.destination-box h2{
+  font-size: 3rem;
+  margin-bottom: 20px;
+}
+.carousel-control-prev,
+.carousel-control-next {
+    width: auto;
+    z-index: 3;
+    font-size: 2rem; /* Increase the size */
+    font-weight: bold; /* Make it bold */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    width: 4rem; /* Increase icon size */
+    height: 4rem;
+    filter: brightness(100%); /* Ensure visibility */
+    background-color: rgba(0, 0, 0, 0); /* Darker background for contrast */
+    border-radius: 50%; /* Optional: Make it circular */
+    padding: 10px;
+}
+
+.carousel-control-prev {
+  left: 35%;
+  top: 500px;
+}
+.carousel-control-next {
+  right: 35%;
+  top: 500px;
+}
+
+#DESTINATIONS{
+  color: white;
+  font-size: 110px;
+  font-weight: 900;
+  padding-top: 70px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+#bucket-list{
+  color: white;
+  font-size: 50px;
+  font-weight: 100;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+/* section-2 end */
+
+/* section-3 start */
+#section-3 .container-fluid {
+  height: 100%;
+}
+
+#section-3 {
+  position: relative;
+  width: 100vw;
+  height: 1100px; /* Ensure it takes full height */
+  background-image: url('img-3.jpg'); /* Add your image */
+  background-size: cover;
+  background-position: center;
+}
+
+#attractions{
+  color: rgb(60, 188, 238);
+  font-size: 110px;
+  font-weight: 900;
+  padding-top: 70px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+#stories{
+  color: rgb(60, 188, 238);
+  font-size: 45px;
+  font-weight: 100;
+  font-family:canada-type-gibson, sans-serif;
+}
+
+.fixed-title-3 {
+  position: absolute; /* Now scoped to .img-2 */
+  top: 10px; /* Adjust as needed */
+  left: 50%;
+  transform: translateX(-50%);
+  color: #fff;
+  font-size: 3rem;
+  font-weight: bold;
+  z-index: 3;
+}
+
+.img-3 {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.8); /* White overlay for brightness */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Slick Slider Wrapper */
+.carousel-wrapper {
+  width: 80%;
+  margin-top: 100px;
+}
+
+/* Proper Spacing for Slick Slides */
+.slick-list {
+  padding: 0 50px !important; /* Equal spacing near buttons */
+}
+
+.slick-slide {
+  padding: 0 15px; /* Equal spacing between slides */
+  display: flex;
+  justify-content: center;
+}
+
+/* Portrait Image Styling */
+.slick-slide img {
+  width: 100%;
+  max-width: 320px;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Custom Slick Dots */
+.slick-dots {
+  bottom: -30px;
+  visibility: hidden;
+}
+.slick-dots li button:before {
+  font-size: 12px;
+  color: white;
+}
+
+/* Navigation Buttons */
+.slick-prev, .slick-next {
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.slick-prev:hover, .slick-next:hover {
+  background: rgba(0, 0, 0, 0.8);
+}
+/* section-3 end */
+
+/* section-4 start*/
+#section-4{
+  height: 1500px;
+  width: 100%;
+  background-image: linear-gradient(to bottom,rgb(225, 41, 41) 35%,white 35% 100%);
+}
+
+#crafts{
+  color: white;
+  font-size: 110px;
+  font-weight: 900;
+  padding-top: 70px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+#traditions{
+  color: white;
+  font-size: 45px;
+  font-weight: 300;
+  font-family:dubai, sans-serif;
+}
+
+.fixed-title-4{
+  padding-top: 40px;
+  position: absolute;
+  left: 50%;
+  z-index: 3;
+  font-size: 3rem;
+  font-weight: bold;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+}
+
+.slick-carousel-4 {
+  width: 95%; /* Increased width */
+  margin: 0 auto;
+  padding-top: 350px;
+}
+
+.slick-carousel-4 .craft-card {
+  background: rgb(241, 237, 237);
+  padding: 15px;
+  margin: 10px; /* Adds spacing between cards */
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease-in-out;
+  height: 550px; /* Set fixed height */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.slick-carousel-4 .craft-card:hover {
+  transform: scale(1.05); /* Slight zoom effect */
+}
+
+.slick-carousel-4 .craft-card img {
+  max-width: 100%;
+  height: 300px; /* Adjusted image height */
+  border-radius: 10px;
+  object-fit: cover; /* Ensures images fit well */
+}
+
+.craft-info {
+  padding: 10px;
+}
+
+.craft-location {
+  color: red;
+  font-weight: bold;
+  font-size: 15px;
+  justify-content: start;
+  margin-top: 20px;
+}
+
+.craft-title {
+  font-size: 30px;
+  font-weight: bold;
+  justify-content: start;
+  text-align: left;
+  margin-top: 10px;
+  color: black;
+}
+
+.slick-slide {
+  margin: 0; /* Remove any extra spacing */
+}
+
+#discover-more{
+  margin-top: 80px;
+  font-size: 20px;
+  height: 60px;
+  width: 230px;
+  border-radius: 50px;
+  background-color: red;
+  color: white;
+  border: none;
+  font-weight: bold;
+  padding: 10px;
+  justify-content: center;
+}
+
+#celebration{
+  color: red;
+  font-size: 110px;
+  font-weight: 900;
+  font-family:dubai, sans-serif;
+}
+
+#everyday{
+  color: red;
+  font-size: 45px;
+  font-weight: 300;
+  padding-top: 70px;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.fillters{
+  padding-top: 20px;
+}
+
+#fillter1{
+  height: 50px;
+  width: 150px;
+  background-color: white;
+  color: black;
+  font-size: 25px;
+  font-weight: 700;
+  font-family:dubai, sans-serif;
+  border: 2px solid  rgb(208, 205, 205);
+  border-radius: 5px;
+  margin: 2px;
+}
+
+#fillter2{
+  height: 50px;
+  width: 150px;
+  background-color: white;
+  color: black;
+  font-size: 25px;
+  font-weight: 700;
+  font-family:dubai, sans-serif;
+  border: 2px solid rgb(208, 205, 205);
+  border-radius: 5px;
+  margin: 2px;
+}
+
+#fillter3{
+  height: 50px;
+  width: 140px;
+  background-color: white;
+  color: black;
+  font-size: 25px;
+  font-weight: 700;
+  font-family:dubai, sans-serif;
+  border: 2px solid  rgb(208, 205, 205);
+  margin: 2px;
+  border-radius: 5px;
+}
+
+#fillter1:hover, #fillter2:hover, #fillter3:hover{
+  background-color: red;
+  color: white;
+}
+
+/* section-4 end*/
+
+/* section-4 start*/
+#section-5{
+  height: 500px;
+  width: 100%;
+  background-image:url(abstract-yellow-thin-rounded-line-pattern-oblique-pattern-background-and-texture-vector.jpg);
+}
+
+.fixed-title-6{
+  padding-top: 30px;
+  position: absolute;
+  left: 50%;
+  z-index: 3;
+  font-size: 3rem;
+  font-weight: bolder;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+}
+
+#fillter4, #fillter5{
+  height: 60px;
+  width: 250px;
+  background-color: white;
+  color: black;
+  font-size: 30px;
+  font-weight: 700;
+  font-family:dubai, sans-serif;
+  border: 2px solid  rgb(208, 205, 205);
+  margin: 10px;
+  border-radius: 5px;
+}
+
+#fillter4:hover, #fillter5:hover{
+  background-color: red;
+  color: white;
+}
+
+.fillters-diaries{
+  padding-top: 350px;
+}
+/* section-5 end*/
+
+/* section-6 start*/
+#section-6{
+  height: 800px;
+  width: 100%;
+}
+
+#why-us{
+  color: rgb(35, 61, 61);
+  font-size: 40px;
+  padding-top: 80px;
+  padding-left: 40px;
+  font-weight: 900;
+  font-family: microsoft yahei UI;
+}
+
+.features-container {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  padding: 20px;
+  margin: 0;
+}
+
+.feature-box {
+  flex: 1;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  height: 500px;
+  width: 200px;
+}
+
+.icon {
+  font-size: 50px;
+  padding: 70px;
+}
+
+h2 {
+  font-size: 30px;
+  padding: 20px;
+}
+
+p {
+  font-size: 14px;
+  color: #555;
+  padding: 0px 20px;
+}
+
+.light-green { background-color: #eaf4e0; }
+.light-blue { background-color: #e6f1f8; }
+.light-red { background-color: #fde8e8; }
+.light-yellow { background-color: #fef7e5; }
+
+/* section-6 end*/
+
+/* section 7 start */
+#section-7{
+  height: 500px;
+  width: 100%;
+  background-image: url("haridwar-2.jpg");
+}
+.back-2{
+  background-image: linear-gradient(to top,rgba(80, 29, 22, 0.9), rgba(0, 0, 0, 0.8));
+  height: 500px;
+  width: 100%;
+  display: inline;
+}
+
+.title{
+  color: white;
+  font-size: 50px;
+  font-weight: 900;
+  padding-top: 70px;
+  font-family:Arial, Helvetica, sans-serif;
+  padding-bottom: 10px;
+}
+
+.items-7{
+  font-size: 25px;
+  color: white;
+  font-weight: 200;
+  padding: 5px;
+  gap: 20px;
+  list-style: none;
+  text-decoration: none;
+}
+
+#follow-us{
+  color: white;
+  font-size: 30px;
+  font-weight: 900;
+  padding-top: 20px;
+  font-family:Arial, Helvetica, sans-serif;
+  text-align: start;
+  text-decoration: none;
+}
+
+.img-7{
+  height: 150px;
+  width: 150px;
+  padding: 10px;
+}
+
+.social-icons a {
+  color: white;
+  transition: color 0.3s;
+}
+.social-icons a:hover {
+  color: #00aced;
+}
+#social-media{
+  padding-top: 15px;
+  padding-left: 0px;
+}
+/* section-7 end*/
